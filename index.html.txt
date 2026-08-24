@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foça'da Başlayan Hikayemiz ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    
+    body {
+      background: #0f172a;
+      font-family: 'Poppins', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      padding: 20px;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Foça Acar Camping Sahili / Festival Atmosferi Arka Planı */
+    .bg-image {
+      position: fixed;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: url('https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      filter: brightness(0.38) blur(2px);
+      z-index: 1;
+      transform: scale(1.05);
+    }
+
+    .container {
+      position: relative;
+      z-index: 2;
+      max-width: 650px;
+      width: 100%;
+      background: rgba(15, 23, 42, 0.78);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 24px;
+      padding: 35px 25px;
+      box-shadow: 0 25px 50px rgba(0,0,0,0.6);
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: linear-gradient(135deg, #ff4b2b, #ff416c);
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+      font-weight: 600;
+      text-transform: uppercase;
+      margin-bottom: 15px;
+      box-shadow: 0 4px 15px rgba(255, 65, 108, 0.4);
+    }
+
+    h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 2.8rem;
+      color: #ff758c;
+      margin-bottom: 10px;
+      text-shadow: 0 2px 10px rgba(255, 117, 140, 0.3);
+    }
+
+    .location {
+      font-size: 0.95rem;
+      color: #cbd5e1;
+      margin-bottom: 25px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    /* Sayaç Kutuları */
+    .timer-title {
+      font-size: 0.9rem;
+      color: #94a3b8;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 12px;
+    }
+
+    .timer {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+
+    .time-box {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 12px 16px;
+      border-radius: 16px;
+      min-width: 75px;
+    }
+
+    .time-box span {
+      display: block;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .time-box label {
+      font-size: 0.75rem;
+      color: #94a3b8;
+    }
+
+    /* Not Kartları */
+    .notes-grid {
+      display: grid;
+      gap: 15px;
+      margin-top: 20px;
+      text-align: left;
+    }
+
+    .note-card {
+      background: rgba(255, 255, 255, 0.05);
+      border-left: 4px solid #ff416c;
+      padding: 15px 18px;
+      border-radius: 0 12px 12px 0;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #e2e8f0;
+    }
+
+    .note-card strong {
+      color: #ff758c;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .heart-icon {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      animation: heartBeat 1.3s infinite ease-in-out;
+    }
+
+    @keyframes heartBeat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.15); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="bg-image"></div>
+
+  <div class="container">
+    <div class="heart-icon">🎸⛺❤️</div>
+    <span class="badge">25 Ağustos 2024 • What A Fest Foça</span>
+    <h1>Acar Camping Sahilindeki O Masal</h1>
+    
+    <div class="location">
+      📍 İzmir Foça Acar Camping Sahili — Müzik, Deniz ve Sen...
+    </div>
+
+    <div class="timer-title">O Büyülü Anın Üzerinden Geçen Zaman</div>
+    <div class="timer">
+      <div class="time-box"><span id="days">0</span><label>GÜN</label></div>
+      <div class="time-box"><span id="hours">0</span><label>SAAT</label></div>
+      <div class="time-box"><span id="minutes">0</span><label>DAKİKA</label></div>
+      <div class="time-box"><span id="seconds">0</span><label>SANİYE</label></div>
+    </div>
+
+    <div class="notes-grid">
+      <div class="note-card">
+        <strong>🎶 Festival Işıkları Altında</strong>
+        What A Fest'in o coşkulu festival havası, sahile vuran dalgalar ve fonda çalan şarkılar... Ama benim için o kalabalıkta dünya durmuştu.
+      </div>
+      <div class="note-card">
+        <strong>🌊 İlk Öpücüğümüz</strong>
+        25 Ağustos 2024 gecesi, Foça sahilinde dudaklarımızın buluştuğu o saniye hayatımın en güzel melodisi çalmaya başladı.
+      </div>
+      <div class="note-card">
+        <strong>💖 İyi Ki Varsın Sevgilim</strong>
+        O sahil akşamında başlayan bu hikaye, kalbimi dolduran en büyük mutluluk. İyi ki o an seninle göz göze geldik, iyi ki benimsin!
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+  <script>
+    // Sayfa açıldığında romantik konfeti
+    window.onload = () => {
+      confetti({
+        particleCount: 120,
+        spread: 80,
+        origin: { y: 0.6 }
+      });
+    };
+
+    // Tam Tarih: 25 Ağustos 2024
+    const firstKissDate = new Date('2024-08-25T22:00:00');
+
+    function updateTimer() {
+      const now = new Date();
+      const diff = now - firstKissDate;
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((diff / (1000 * 60)) % 60);
+      const seconds = Math.floor((diff / 1000) % 60);
+
+      document.getElementById('days').innerText = days;
+      document.getElementById('hours').innerText = hours;
+      document.getElementById('minutes').innerText = minutes;
+      document.getElementById('seconds').innerText = seconds;
+    }
+
+    setInterval(updateTimer, 1000);
+    updateTimer();
+  </script>
+</body>
+</html>
